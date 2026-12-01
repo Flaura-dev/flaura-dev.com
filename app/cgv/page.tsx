@@ -140,8 +140,8 @@ const sections: LegalSection[] = [
           </li>
         </ul>
         <p>
-          Les délais de réalisation prévus au devis courent alors à compter de la fin du délai de
-          rétractation, ou de la demande expresse de démarrage.
+          Les délais de réalisation prévus au devis courent alors au plus tôt à compter de la fin du
+          délai de rétractation, ou de la demande expresse de démarrage.
         </p>
       </>
     ),
@@ -304,7 +304,12 @@ const sections: LegalSection[] = [
     content: (
       <>
         <p>
-          Les délais figurent au devis. Ils supposent que le Client remplisse ses engagements de l’
+          Les délais figurent au devis à titre d’estimation. Ils courent à partir du jour où la
+          Prestataire a reçu le dossier complet et, le cas échéant, l’acompte. Le dossier complet
+          réunit tous les contenus (textes, images, logos), les informations et les accès
+          nécessaires pour réaliser le site&nbsp;; la Prestataire confirme cette date au Client par
+          e-mail, ou lui indique ce qui manque. Ils supposent ensuite que le Client remplisse ses
+          engagements de l’
           <Art n={8} /> dans les temps.
         </p>
         <p>
@@ -780,7 +785,7 @@ export default function CgvPage() {
         <>
           Version 1.0 · en vigueur au 1<sup>er</sup> novembre 2026
           <br />
-          Dernière mise à jour&nbsp;: 26 novembre 2026
+          Dernière mise à jour&nbsp;: 1<sup>er</sup> décembre 2026
         </>
       }
       intro={

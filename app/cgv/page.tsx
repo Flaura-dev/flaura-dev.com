@@ -257,7 +257,8 @@ const sections: LegalSection[] = [
         <p>
           Le Client collabore activement au projet. Il désigne un interlocuteur, fournit dans les
           délais convenus les contenus (textes, images, logos) et les accès nécessaires, et répond
-          aux demandes de validation.
+          aux demandes de validation. Pendant le projet, le Client ne fait pas intervenir un autre
+          prestataire sur le site en cours de réalisation sans l’accord écrit de la Prestataire.
         </p>
         <p>
           Le Client reste seul responsable de la conformité juridique de son site et de son activité
@@ -684,6 +685,13 @@ const sections: LegalSection[] = [
           personnelles, l’accord écrit préalable du Client est requis.
         </p>
         <p>
+          La Prestataire n’est tenue à aucune exclusivité ni à aucune clause de non-concurrence.
+          Pendant le contrat comme après sa fin, elle reste libre de travailler pour d’autres
+          clients, y compris des concurrents du Client ou des entreprises du même secteur
+          d’activité. Elle ne réutilise pour eux ni les informations confidentielles du Client, ni
+          ses contenus, ni les éléments qui lui sont cédés.
+        </p>
+        <p>
           Les présentes CGV sont soumises au droit français. En cas de différend, les parties
           recherchent d’abord une solution amiable pendant trente jours à compter d’une réclamation
           écrite. À défaut, le litige est porté devant le tribunal compétent selon les règles de
@@ -785,7 +793,7 @@ export default function CgvPage() {
         <>
           Version 1.0 · en vigueur au 1<sup>er</sup> novembre 2026
           <br />
-          Dernière mise à jour&nbsp;: 1<sup>er</sup> décembre 2026
+          Dernière mise à jour&nbsp;: 2 décembre 2026
         </>
       }
       intro={

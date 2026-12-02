@@ -273,6 +273,31 @@ const sections: LegalSection[] = [
           La Prestataire peut refuser d’intégrer un contenu manifestement illicite et suspendre la
           prestation jusqu’à son retrait.
         </p>
+        <p>
+          Pour les photos et vidéos qu’il fournit, le Client garantit en être l’auteur ou avoir
+          obtenu l’autorisation du photographe et de toute autre personne qui a des droits dessus.
+          Si des personnes y sont reconnaissables (portraits, équipe, clients), il garantit avoir
+          obtenu leur accord écrit pour cette utilisation, ou celui des titulaires de l’autorité
+          parentale pour un mineur. Il garantit aussi l’exactitude des informations qu’il fournit
+          (prix, qualifications, labels, avis, coordonnées). La Prestataire ne vérifie ni ces
+          droits, ni ces accords, ni ces informations. En cas de refonte, ces garanties couvrent
+          aussi les contenus repris du site actuel.
+        </p>
+        <p>
+          Lorsque la Prestataire propose des photos issues de banques d’images, elle respecte leur
+          licence et les soumet à la validation du Client avant la mise en ligne. Pour les personnes
+          et les éléments protégés qui y apparaissent, elle ne donne pas d’autre garantie que celle
+          de la banque d’images.
+        </p>
+        <p>
+          Si un tiers met en cause la Prestataire à cause d’un contenu ou d’une information fournis
+          par le Client, par exemple une personne qui n’avait pas accepté d’apparaître sur une
+          photo, la Prestataire en informe le Client sans délai. Le Client répond à la réclamation,
+          retire ou remplace le contenu concerné, et prend en charge les frais de défense
+          raisonnables de la Prestataire et les sommes dues au tiers. Cette garantie continue après
+          la fin du contrat. Elle ne s’applique pas si la réclamation résulte d’une faute de la
+          Prestataire.
+        </p>
       </>
     ),
   },

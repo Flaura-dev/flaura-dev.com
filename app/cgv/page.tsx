@@ -461,6 +461,15 @@ const sections: LegalSection[] = [
           </li>
         </ul>
         <p>
+          En plus du site, lorsque le devis comprend des options livrées séparément (logo, visuels,
+          supports à imprimer, textes), la Prestataire cède au Client les droits patrimoniaux
+          d’auteur dont elle est titulaire sur ces éléments, une fois validés et livrés, dans les
+          mêmes conditions et avec les mêmes exclusions. Cette cession couvre leurs versions
+          modifiables remises au Client, tous les supports imprimés ou numériques et, pour un logo,
+          son dépôt comme marque. La Prestataire ne vérifie pas si une marque proche existe déjà et
+          ne dépose pas de marque&nbsp;: ces démarches relèvent du Client.
+        </p>
+        <p>
           La Prestataire s’appuie sur des outils logiciels, y compris des outils d’assistance au
           développement. Elle relit, teste et reste responsable de l’ensemble du code livré.
         </p>
@@ -818,7 +827,7 @@ export default function CgvPage() {
         <>
           Version 1.0 · en vigueur au 1<sup>er</sup> novembre 2026
           <br />
-          Dernière mise à jour&nbsp;: 2 décembre 2026
+          Dernière mise à jour&nbsp;: 3 décembre 2026
         </>
       }
       intro={

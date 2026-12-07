@@ -1,12 +1,15 @@
 import Image, { type StaticImageData } from "next/image";
 import leaAfter from "@/assets/projects/lea-apres.webp";
 import leaBefore from "@/assets/projects/lea-avant.webp";
+import leaBrasDroit from "@/assets/projects/lea-bras-droit-pleine-page.webp";
 import type { Project } from "@/content/projects";
 import { BeforeAfter } from "./BeforeAfter";
 import { BrowserFrame } from "./BrowserFrame";
 import { PROJECT_SHOT_SIZES as SIZES } from "./grid";
+import { ScrollingShot } from "./ScrollingShot";
 
 // captures en 1440x900 : l'avant et l'après se superposent
+// sans comparateur : capture pleine page qui défile
 type ShotProps = {
   src: StaticImageData;
   alt: string;
@@ -61,6 +64,26 @@ export function ProjectVisual({ project, eager, sizes = SIZES }: ProjectVisualPr
             label="Comparer l’ancien et le nouveau site de Léa Grondin"
           />
         </BrowserFrame>
+      );
+    case "lea-bras-droit":
+      // hors tabulation : au clavier, le bouton de la carte fait ce lien
+      return (
+        <a
+          href={project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          tabIndex={-1}
+          className="block size-full"
+        >
+          <BrowserFrame interactive="link">
+            <ScrollingShot
+              src={leaBrasDroit}
+              sizes={sizes}
+              eager={eager}
+              alt="Site Bras droit de Léa Grondin en mode nuit : le titre « Ton bras droit, sans recruter. » à côté d’un téléphone, puis ses offres, son quiz, ses témoignages et sa FAQ"
+            />
+          </BrowserFrame>
+        </a>
       );
   }
 }

@@ -19,7 +19,7 @@ export const site = {
   callDuration: "30", // minutes
   petals: true,
   indexable,
-  updatedAt: "2026-11-09", // date du sitemap, à changer à la main
+  updatedAt: "2026-12-07", // date du sitemap, à changer à la main
   available: true, // mentions "disponible"
 };
 
